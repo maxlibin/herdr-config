@@ -31,3 +31,9 @@ rows = [
 
 [ui.toast]
 delivery = "herdr"
+
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "maxlibin.herdr-teammates.open"
+description = "Claude team"
